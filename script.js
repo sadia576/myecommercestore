@@ -54,7 +54,7 @@ if (featureContainer) {
 // ================= PRODUCTS =================
 const products = [
 
-  { name: "Black Plain Cotton Hoodie For Men", brand: "Adidas", price: 78, image: "images/pro1.jpeg" },
+  { name: "Black Plain Cotton Hoodie For Men", brand: "Adidas", price: 78, image: "images/sp3.jpg" },
 
   { name: "Black Leather Puffer Jacket", brand: "Adidas", price: 78, image: "images/pro2.jpeg" },
 
