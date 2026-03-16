@@ -23,7 +23,10 @@
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="cart.html" id="lg-bag"><i class="fa-solid fa-cart-shopping"></i></a></li>
+        <li> <a href="cart.html" id="lg-bag">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-item-count">0</span>
+          </a></li>
         <a href="#" id="close"><i class="fas fa-times"></i></a>
       </ul>
     </div>
@@ -41,8 +44,28 @@
     <p>Save more with coupons & up to 70% off!</p>
   </section>
 
+   <!-- search products -->
+<!-- <input type="text" id="search" placeholder="Search products..."> -->
+
+
+
   <!-- Shop Products -->
   <section id="product1" class="section-p1">
+
+    <!-- FILTER SIDEBAR -->
+<div class="shop-filter">
+
+<h2>Filter</h2>
+<div class="filtrbtn">
+<button data-category="all">All</button>
+<button data-category="Jacket">Jackets</button>
+<button data-category="hoodie">Hoodie</button>
+<button data-category="Track-Suit">Track Suits</button>
+</div>
+
+
+</div>
+
     <div class="pro-container" id="shop-products">
       <!-- Products will load dynamically here -->
     </div>
